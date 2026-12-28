@@ -88,6 +88,11 @@
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "prepublishOnly": "pnpm build"
   },
+  "pnpm": {
+    "overrides": {
+      "@aws-sdk/xml-builder@3.972.30>fast-xml-parser": "5.12.1"
+    }
+  },
   "peerDependencies": {
     "@earendil-works/pi-ai": "^0.75.5"
   },
